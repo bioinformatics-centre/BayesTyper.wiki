@@ -1,3 +1,8 @@
+## Variation priors ##
+* [BayesTyper_variation_prior_GRCh37](http://people.binf.ku.dk/~lassemaretty/bayesTyper/GRCh37/SNP_dbSNP150common_SV_1000g_dbSNP150all_GDK_GoNL_GTEx_GRCh37.vcf)
+* [BayesTyper_variation_prior_GRCh38](http://people.binf.ku.dk/~lassemaretty/bayesTyper/GRCh38/SNP_dbSNP150common_SV_1000g_dbSNP150all_GDK_GoNL_GTEx_GRCh38.vcf)
+
+## Sources ##
 #### GRCh37 ####
 |Source|Version|Filters\*|Lifted|Reference|
 |------|-------|--------|------|---------|
