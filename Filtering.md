@@ -6,4 +6,4 @@ The `BayesTyper genotype` procedure applies four ‘hard’ filters by default:
 
 A BayesTyper callset can be refiltered using `bayesTyperTools filter -o <output_prefix> -v <bayestyper_calls>.vcf -g <ref_build>_canon.fa -d <ref_build>_decoy.fa --kmer-coverage-filename integrated_calls_kmer_coverage_estimates.txt --min-number-of-homozygote <INT> --min-number-of-kmers <INT> --min-genotype-posterior <FLOAT>`
 
-**Tip:** Independent genotyping units produced by BayesTyper cluster can be filtered before concatenation and the workload can hence be distributed across multiple nodes on a cluster.
+**Tip:** Independent genotyping units produced by `BayesTyper cluster` can be filtered before concatenation and the filtering workload can hence be distributed across multiple nodes on a cluster.
