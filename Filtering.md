@@ -8,6 +8,6 @@ A BayesTyper callset can be refiltered using `bayesTyperTools filter -v <genotyp
 
 * `<genotype_output_prefix>_genomic_parameters.txt` is produced by `bayesTyper genotype`.
 
-**Important:** No information is lost during filtering. Therefore to create an unfiltered callset (remove all previous filters) one can simply run `bayesTyperTools filter -v <genotype_output_prefix>.vcf -o <output_prefix> --min-number-of-homozygote 0 --min-genotype-posterior 0 --min-number-of-kmers 0 --kmer-coverage-filename ""`
+**Important:** No information is lost during filtering. An unfiltered callset (remove all previous filters) can therefore be created by using `bayesTyperTools filter -v <genotype_output_prefix>.vcf -o <output_prefix> --min-number-of-homozygote 0 --min-genotype-posterior 0 --min-number-of-kmers 0 --kmer-coverage-filename ""`
 
 **Note:** Independent genotyping units produced by `bayesTyper cluster` can be filtered before concatenation and the filtering workload can hence be distributed across multiple nodes on a cluster.
