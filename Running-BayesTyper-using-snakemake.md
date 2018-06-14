@@ -4,7 +4,7 @@ We provide a *snakemake* workflow that automates the execution of the different 
 
 ## Setting up BayesTyper with *snakemake* ##
 1. Install [*snakemake*](http://snakemake.readthedocs.io/en/stable/getting_started/installation.html)
-    * **Note:** Snakemake requires *Python3* and the BayesTyper workflow further uses the *Pandas* python package. Use ´conda create -n <project_name> python=3.6 snakemake pandas´ and ´conda activate <project_name>´ to quickly get up and running 
+    * **Note:** Snakemake requires *Python3* and the BayesTyper workflow further uses the *Pandas* python package. Use `conda create -n <project_name> python=3.6 snakemake pandas` and `conda activate <project_name>` to quickly get up and running 
 2. Download the [latest](https://github.com/bioinformatics-centre/BayesTyper/releases/latest) BayesTyper release ( *snakemake* files included)
 3. Edit the `config.yaml` and `samples.tsv` files located together with the workflow and move them to the directory where you want the outputs from the pipeline to be placed.
     * **Important:** Do not change the header of `samples.tsv`
