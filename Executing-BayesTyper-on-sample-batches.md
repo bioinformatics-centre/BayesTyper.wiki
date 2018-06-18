@@ -1,6 +1,6 @@
 It is currently only possible to run *BayesTyper* on 30 samples at the time. Hence, to run on more samples:
 1. Generate a set of variant candidates across all samples
 2. Run *BayesTyper* on batches of 30 samples using variant candidates from **all** samples as variant input
-3. Combine the the batch vcf files using `bcftools merge --filter-logic x --info-rules ACP:max <bayestyper_batch_1.vcf.gz> <bayestyper_batch_2.vcf.gz> ...` 
+3. Combine the the batch vcf files using `bcftools merge --filter-logic x --info-rules ACP:max -O z -o <output_prefix>.vcf.gz <bayestyper_batch_1.vcf.gz> <bayestyper_batch_2.vcf.gz> ...` 
 
     * **Important:** Non *PASS* filters are not guaranteed to be consistent after merge
