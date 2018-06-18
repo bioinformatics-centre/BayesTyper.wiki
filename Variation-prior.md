@@ -1,6 +1,6 @@
-A database of known human variation is available in the BayesTyper human data bundle ([GRCh37](http://people.binf.ku.dk/~lassemaretty/bayesTyper/bayestyper_GRCh37_bundle.tar.gz) and [GRCh38](http://people.binf.ku.dk/~lassemaretty/bayesTyper/bayestyper_GRCh38_bundle.tar.gz)).
+A database of known human variation (*variation prior*) is available in the BayesTyper human data bundle ([GRCh37](http://people.binf.ku.dk/~lassemaretty/bayesTyper/bayestyper_GRCh37_bundle.tar.gz) and [GRCh38](http://people.binf.ku.dk/~lassemaretty/bayesTyper/bayestyper_GRCh38_bundle.tar.gz)). The *variation prior* contains variants from the following studies:
 
-### GRCh37 ###
+#### GRCh37 ####
 |Source|Version|Filters\*|Lifted|Reference|
 |------|-------|--------|------|---------|
 |dbSNP|150|No rare SNVs|No|[link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC29783/)|
@@ -9,7 +9,7 @@ A database of known human variation is available in the BayesTyper human data bu
 |Genotype-Tissue Expression (GTEx) Project|GTEx Analysis V6|No SNVs|No|[link](http://www.nature.com/ng/journal/v49/n5/full/ng.3834.html)|
 |GenomeDenmark (GDK)|v1.0|No SNVs|From GRCh38|[link](http://www.nature.com/nature/journal/vaop/ncurrent/full/nature23264.html)|
 
-### GRCh38 ###
+#### GRCh38 ####
 |Source|Version|Filters\*|Lifted|Reference|
 |------|-------|--------|------|---------|
 |dbSNP|150|No rare SNVs|No|[link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC29783/)|
