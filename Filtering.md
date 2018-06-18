@@ -4,7 +4,9 @@ Four ‘hard’ filters are applied to the `bayesTyper genotype` output by defau
 * Genotype filter: Remove genotypes containing alleles with a fraction of observed (non­ zero coverage) k­mers (FAK) below 1-e<sup>-0.275*x*</sup>, where *x* is the sample­ specific mean of the negative binomial distribution used to model the k­mer coverage.
 * Genotype filter: Remove genotypes with a genotype posterior probability (GPP) below 0.99.
 
-A BayesTyper callset can be refiltered using `bayesTyperTools filter -v <genotype_output> -o <output_prefix> -z --min-homozygote-genotypes <INT> --min-genotype-posterior <FLOAT> --min-number-of-kmers <FLOAT> --kmer-coverage-file <genotype_output_prefix>_genomic_parameters.txt`
+### Refiltering ###
+
+The BayesTyper output can be refiltered using `bayesTyperTools filter -v <genotype_output> -o <output_prefix> -z --min-homozygote-genotypes <INT> --min-genotype-posterior <FLOAT> --min-number-of-kmers <FLOAT> --kmer-coverage-file <genotype_output_prefix>_genomic_parameters.txt`
 
 * `<genotype_output_prefix>_genomic_parameters.txt` is produced by `bayesTyper genotype`.
 
