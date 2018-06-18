@@ -1,3 +1,5 @@
+A database of known human variation is available in the BayesTyper human data bundle ([GRCh37](http://people.binf.ku.dk/~lassemaretty/bayesTyper/bayestyper_GRCh37_bundle.tar.gz) and [GRCh38](http://people.binf.ku.dk/~lassemaretty/bayesTyper/bayestyper_GRCh38_bundle.tar.gz)).
+
 ### GRCh37 ###
 |Source|Version|Filters\*|Lifted|Reference|
 |------|-------|--------|------|---------|
