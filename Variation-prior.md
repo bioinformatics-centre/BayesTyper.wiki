@@ -1,9 +1,4 @@
-## Variation priors ##
-* [BayesTyper_variation_prior_GRCh37](http://people.binf.ku.dk/~lassemaretty/bayesTyper/GRCh37/SNP_dbSNP150common_SV_1000g_dbSNP150all_GDK_GoNL_GTEx_GRCh37.vcf)
-* [BayesTyper_variation_prior_GRCh38](http://people.binf.ku.dk/~lassemaretty/bayesTyper/GRCh38/SNP_dbSNP150common_SV_1000g_dbSNP150all_GDK_GoNL_GTEx_GRCh38.vcf)
-
-## Sources ##
-#### GRCh37 ####
+### GRCh37 ###
 |Source|Version|Filters\*|Lifted|Reference|
 |------|-------|--------|------|---------|
 |dbSNP|150|No rare SNVs|No|[link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC29783/)|
@@ -12,7 +7,7 @@
 |Genotype-Tissue Expression (GTEx) Project|GTEx Analysis V6|No SNVs|No|[link](http://www.nature.com/ng/journal/v49/n5/full/ng.3834.html)|
 |GenomeDenmark (GDK)|v1.0|No SNVs|From GRCh38|[link](http://www.nature.com/nature/journal/vaop/ncurrent/full/nature23264.html)|
 
-#### GRCh38 ####
+### GRCh38 ###
 |Source|Version|Filters\*|Lifted|Reference|
 |------|-------|--------|------|---------|
 |dbSNP|150|No rare SNVs|No|[link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC29783/)|
