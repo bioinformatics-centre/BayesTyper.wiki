@@ -1,0 +1,7 @@
+BayesTyper have been developed with human data in mind, however there is no theoretical problem with running BayesTyper on other organisms. When running on other organisms please be aware of the following:
+
+   * BayesTyper only supports haploid and diploid chromosomes and the ploidy is currently hard-coded in the program. For female samples (*F* in the `<samples>.tsv` input file) xd chromosomes named *X* or *chrX* will be diploid and chromosomes named *chrY* or *Y* will not be genotyped. For male samples (*M* in the `<samples>.tsv` input file) chromosomes named *X*, *chrX*, *chrY* or *Y* will be haploid. All other chromosomes will be diploid (excluding chromosomes in the *decoy* reference file).
+   * The decoy reference file should contain all chromosomes were the ploidy is unknown such as mitrocondrial or unplaced contigs. Also **remove all alternative contigs** from both the genome and decoy reference file.
+   * We recommend that you do not filter the candidate variants prior to running BayesTyper.
+   * The candidate variants should contain SNVs, indels and structural variants. Include already known variants if available for the organism. For structural variants include only variant with breakpoint resolution.
+   * The input candidate variants should ideally contain at least 1 million SNVs (needed for accurate estimation of noise parameters).
