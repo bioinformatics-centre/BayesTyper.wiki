@@ -8,5 +8,3 @@ BayesTyper has been developed with human data in mind, however there is no theor
 * We recommend that you do not filter the candidate variants prior to running BayesTyper.
 * The candidate variants should contain SNVs, indels and structural variants. Include already known variants if available for the organism. For structural variants include only variants with breakpoint resolution.
 * The input candidate variant set should ideally contain at least 100,000 candidate SNVs that are not clustered with structural variants (needed for accurate estimation of parameters).
-
-**Note:** We are currently working on a new release that will allow the user to specify the ploidy levels for all chromosomes. In addition to this, we are also working on improving the genomic and noise rate estimators, such that they also work on haploid genomes.
