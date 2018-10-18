@@ -1,7 +1,7 @@
 #### Prerequisites ####
 * [GCC](https://gcc.gnu.org) (c++11 support required)
 * [CMake](https://cmake.org) (version 2.8.0 or higher)
-* [Boost](http://www.boost.org) (tested with version 1.53.0, 1.56.0 and 1.59.0, 1.67.0)
+* [Boost](http://www.boost.org) (tested with version 1.53.0, 1.56.0, 1.59.0 and 1.67.0)
 
 #### Compilation ####
 
