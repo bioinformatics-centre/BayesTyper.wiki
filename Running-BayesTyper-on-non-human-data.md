@@ -7,7 +7,6 @@ BayesTyper has been developed with human data in mind, however there is no theor
 * The decoy reference file should contain all chromosomes were the ploidy is unknown such as mitochondrial or unplaced contigs (unless they are known to be autosomal). Also **remove all *alternative* contigs** from both the genome and decoy reference file.
 * We recommend that you do not filter the candidate variants prior to running BayesTyper.
 * The candidate variants should contain SNVs, indels and structural variants. Include already known variants if available for the organism. For structural variants include only variants with breakpoint resolution.
-* The input candidate variants should ideally contain at least 1 million SNVs (needed for accurate estimation of noise parameters).
-* Genomic and noise rate parameters are only estimated from regions between variants and SNVs on diploid chromosomes, respectively. For this reason it is currently **not possible to run BayesTyper on entirely haploid genomes**.
+* The input candidate variant set should ideally contain at least 100,000 candidate SNVs that are not clustered with structural variants (needed for accurate estimation of parameters).
 
 **Note:** We are currently working on a new release that will allow the user to specify the ploidy levels for all chromosomes. In addition to this, we are also working on improving the genomic and noise rate estimators, such that they also work on haploid genomes.
