@@ -4,3 +4,4 @@ BayesTyper has been developed with human data in mind, however there is no theor
 * The decoy reference file should contain all chromosomes were the ploidy is unknown such as mitochondrial or unplaced contigs (unless they are known to be autosomal). Also **remove all *alternative* contigs** from both the genome and decoy reference file.
 * We recommend that you do not filter the candidate variants prior to running BayesTyper.
 * The candidate variants should contain SNVs, indels and structural variants. Include already known variants if available for the organism. For structural variants include only variants with breakpoint resolution.
+* Use the joint noise genotyping mode (`--noise-genotyping`) if only genotyping a few candidate variants (< 100,000).
